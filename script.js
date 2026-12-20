@@ -8,7 +8,7 @@
   "use strict";
 
   /* ---------- PHẦN 1: MẬT KHẨU ---------- */
-  const PASSWORD = "2402"; // cố định, chỉ so sánh đúng chuỗi
+  const PASSWORD = "2810"; // cố định, chỉ so sánh đúng chuỗi
   const LEN = 4;
 
   const $ = (id) => document.getElementById(id);
@@ -719,9 +719,9 @@
   /* ---- tấm thiệp + hiệu ứng gõ chữ ---- */
   const card = $("card");
   const TEXT = [
-    "Sắp đến ngày lễ giáng sinh, trời đã bắt đầu lạnh rùi mẹ nhớ mặc áo ấm vào nhaaaaa ♡!",
-    "Con gửi tới mẹ một vài lời chúc nho nhỏ. Chúc mẹ có một giáng sinh an lành, ấm áp, ngập tràn những yêu thương và cùng những điều hạnh phúc nhất. Mong mẹ sẽ luôn nở nụ cười xinh trên môi, và mong rằng những điều tốt đẹp sẽ đến bên em nha.",
-    "GIÁNG SINH VUI VẺ NHÉ MẸ YÊU",
+    "Sắp đến ngày lễ giáng sinh, trời đã bắt đầu lạnh rùi bản thân phải nhớ mặc áo ấm vào ♡!",
+    "Cho dù cuộc sống có bộn bề áp lực đến đâu thì bản thân vẫn phải luôn mạnh mẽ vượt qua tất cả!",
+    "GIÁNG SINH VUI VẺ NHÉ BẢN THÂN",
   ];
   const outs = ["t1", "t2", "t3"].map($);
   let typeTimer = 0;
