@@ -1,1 +1,1 @@
-Gửi mẹ yêu
+Gửi bạn cùng bàn
